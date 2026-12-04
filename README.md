@@ -3,6 +3,10 @@
 日本の店舗で利用できる支払い方法を選び、OpenStreetMap（OSM）で使う
 `payment:*`タグを生成するブラウザー向けツールです。
 
+各支払いタグの詳しい説明は[Key:payment:*](https://wiki.openstreetmap.org/wiki/JA:Key:payment:*)
+を、日本のキャッシュレス決済については[日本のキャッシュレス決済](https://wiki.openstreetmap.org/wiki/JA:日本のキャッシュレス決済)
+を参照してください。
+
 ## 使い方
 
 1. 支払い方法のボタンを押して、対応状況を選択します。ボタンを押すたびに「yes」、
