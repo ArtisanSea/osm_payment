@@ -22,6 +22,10 @@
   自動で追加するオプション
 - `payment:others=no`を出力に追加するオプション
 
+公衆電話向けに`payment:telephone_cards`も選択できます。このタグは`amenity=telephone`
+の公衆電話に追加するものです。詳しくは[公衆電話のタグ付け](https://wiki.openstreetmap.org/wiki/JA:Tag:amenity=telephone)
+を参照してください。
+
 生成されたタグをOpenStreetMapに登録する前に、店舗の実際の対応状況と
 タグの内容が正しいことを確認してください。
 
